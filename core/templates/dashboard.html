@@ -1,0 +1,246 @@
+{% extends 'base.html' %}
+
+{% block title %}CYBER_AI // Dashboard de Contenido Académico{% endblock %}
+
+{% block content %}
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow flex flex-col gap-8">
+    
+    <!-- Top Dashboard Header Panel -->
+    <div class="p-6 bg-slate-900/40 backdrop-blur-md border border-slate-800 rounded-lg flex flex-col md:flex-row md:items-center md:justify-between gap-4 shadow-[0_0_20px_rgba(0,0,0,0.4)] relative overflow-hidden">
+        <div class="absolute left-0 top-0 bottom-0 w-[4px] bg-emerald-400"></div>
+        <div>
+            <div class="text-[10px] font-mono text-emerald-400 tracking-widest uppercase mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                Terminal Conectada // Sesión de Operador Autorizada
+            </div>
+            <h1 class="font-orbitron font-extrabold text-2xl text-white tracking-wide uppercase">
+                Panel de Investigación y Desarrollo de IA
+            </h1>
+        </div>
+        <!-- Real-time clock for presentation engagement -->
+        <div class="text-right font-mono text-xs text-slate-400 bg-slate-950/60 border border-slate-800 px-4 py-2.5 rounded flex flex-col items-end gap-1 min-w-[200px]">
+            <div>
+                <span class="text-slate-600">SYS_TIME:</span>
+                <span id="live-clock" class="text-cyan-400 font-bold">00:00:00</span>
+            </div>
+            <div>
+                <span class="text-slate-600">REF_DATE:</span>
+                <span class="text-slate-300">08.06.2026</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Grid: Section 1 & 2 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Left Column (Cols 1 to 7): Definition of AI & Academic Citations -->
+        <div class="lg:col-span-7 flex flex-col gap-8">
+            <div class="p-8 bg-slate-900/30 backdrop-blur-md border border-slate-800/80 rounded-lg shadow-xl flex-grow">
+                <div class="flex items-center gap-2 mb-6 border-b border-slate-800/80 pb-4">
+                    <span class="font-mono text-emerald-400 text-sm font-bold">[CONCEPT_01]</span>
+                    <h2 class="font-orbitron font-bold text-lg text-white uppercase tracking-wider">
+                        Definición de Inteligencia Artificial
+                    </h2>
+                </div>
+                
+                <p class="text-slate-300 leading-relaxed text-sm mb-6">
+                    La Inteligencia Artificial (IA) constituye uno de los campos de mayor trascendencia teórica y práctica en las ciencias de la computación. Su objetivo es el modelado y la emulación de capacidades cognitivas mediante sistemas lógicos, algorítmicos y estadísticos. Para definirla con rigurosidad académica, es fundamental examinar las perspectivas teóricas de sus fundadores e investigadores clave:
+                </p>
+
+                <!-- Authors Citation Blocks -->
+                <div class="space-y-6">
+                    <!-- Citation 1: Alan Turing -->
+                    <blockquote class="p-5 bg-slate-950/60 border-l-2 border-cyan-400 rounded-r relative shadow-[inset_0_2px_4px_rgba(0,0,0,0.5)]">
+                        <div class="absolute top-2 right-4 font-mono text-[9px] text-slate-700 select-none">TURING_1950</div>
+                        <p class="text-slate-300 italic text-xs leading-relaxed font-mono">
+                            "Podemos esperar que las máquinas finalmente compitan con los hombres en todos los campos puramente intelectuales. Pero ¿cuáles son los mejores para empezar? [...] Muchos piensan que una actividad muy abstracta, como jugar al ajedrez, sería la mejor."
+                        </p>
+                        <cite class="block mt-2.5 text-[10px] font-mono text-cyan-400 not-italic uppercase tracking-wide">
+                            — Alan Turing, <span class="text-slate-400 font-light">"Computing Machinery and Intelligence" (1950)</span>
+                        </cite>
+                    </blockquote>
+
+                    <!-- Citation 2: John McCarthy -->
+                    <blockquote class="p-5 bg-slate-950/60 border-l-2 border-emerald-400 rounded-r relative shadow-[inset_0_2px_4px_rgba(0,0,0,0.5)]">
+                        <div class="absolute top-2 right-4 font-mono text-[9px] text-slate-700 select-none">MCCARTHY_1956</div>
+                        <p class="text-slate-300 italic text-xs leading-relaxed font-mono">
+                            "El estudio se basará en la conjetura de que cada aspecto del aprendizaje o cualquier otra característica de la inteligencia puede, en principio, describirse con tanta precisión que se puede construir una máquina para simularlo."
+                        </p>
+                        <cite class="block mt-2.5 text-[10px] font-mono text-emerald-400 not-italic uppercase tracking-wide">
+                            — John McCarthy, <span class="text-slate-400 font-light"> Dartmouth Summer Research Project on Artificial Intelligence (1956)</span>
+                        </cite>
+                    </blockquote>
+
+                    <!-- Citation 3: Russell & Norvig -->
+                    <blockquote class="p-5 bg-slate-950/60 border-l-2 border-indigo-400 rounded-r relative shadow-[inset_0_2px_4px_rgba(0,0,0,0.5)]">
+                        <div class="absolute top-2 right-4 font-mono text-[9px] text-slate-700 select-none">RUSSELL_NORVIG_2010</div>
+                        <p class="text-slate-300 italic text-xs leading-relaxed font-mono">
+                            "Nosotros adoptamos el punto de vista de que la inteligencia se relaciona principalmente con la acción racional. Lo ideal es que un agente racional actúe para obtener el mejor resultado o, cuando hay incertidumbre, el mejor resultado esperado."
+                        </p>
+                        <cite class="block mt-2.5 text-[10px] font-mono text-indigo-400 not-italic uppercase tracking-wide">
+                            — Stuart Russell & Peter Norvig, <span class="text-slate-400 font-light">"Artificial Intelligence: A Modern Approach" (2010)</span>
+                        </cite>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column (Cols 8 to 12): Artificial Neural Networks -->
+        <div class="lg:col-span-5 flex flex-col gap-8">
+            <div class="p-8 bg-slate-900/30 backdrop-blur-md border border-slate-800/80 rounded-lg shadow-xl flex-grow flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-2 mb-6 border-b border-slate-800/80 pb-4">
+                        <span class="font-mono text-cyan-400 text-sm font-bold">[CONCEPT_02]</span>
+                        <h2 class="font-orbitron font-bold text-lg text-white uppercase tracking-wider">
+                            Redes Neuronales Artificiales (RNA)
+                        </h2>
+                    </div>
+
+                    <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+                        <p>
+                            Una <strong class="text-white">Red Neuronal Artificial (RNA)</strong> es un modelo matemático computacional inspirado de manera abstracta en la arquitectura sináptica y celular del sistema nervioso biológico.
+                        </p>
+                        <p>
+                            En esencia, consiste en un grafo dirigido de nodos (neuronas artificiales) organizados estructuralmente en capas (Entrada, Capas Ocultas y Salida). Cada neurona recibe estímulos numéricos ($x_i$), aplica una ponderación paramétrica mediante pesos sinápticos ($w_i$), añade un término de sesgo o bias ($b$), y evalúa la suma ponderada agregada mediante una función de activación no lineal ($f$).
+                        </p>
+                        <p class="bg-slate-950/60 p-4 border border-slate-800 rounded font-mono text-xs text-center text-cyan-400 shadow-[inset_0_2px_4px_rgba(0,0,0,0.6)]">
+                            y = f( &sum; (w_i * x_i) + b )
+                        </p>
+                        <p>
+                            El aprendizaje se produce adaptando iterativamente los pesos y sesgos mediante el algoritmo de **Backpropagation** (Retropropagación del Gradiente) y optimizadores basados en el descenso del gradiente, minimizando así una función de costo o pérdida ($L$).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Academic Graphic / Deco -->
+                <div class="mt-6 p-4 bg-slate-950/40 border border-slate-900 rounded-lg flex items-center justify-between text-xs font-mono text-slate-500">
+                    <div class="flex items-center gap-2">
+                        <div class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></div>
+                        <span>ACTIVACIÓN SINÁPTICA: SIGMOIDE / ReLU</span>
+                    </div>
+                    <span class="text-slate-600">OPTIMIZADOR: ADAM</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Section: Classification & Types of Neural Networks (Grid) -->
+    <div class="space-y-6">
+        <div class="flex items-center gap-2 border-b border-slate-800/80 pb-4">
+            <span class="font-mono text-cyan-400 text-sm font-bold">[CLASSIF_03]</span>
+            <h2 class="font-orbitron font-bold text-lg text-white uppercase tracking-wider">
+                Clasificación de Arquitecturas Neuronales
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Card 1: Feedforward -->
+            <div class="p-6 bg-slate-900/20 backdrop-blur-sm border border-emerald-500/20 hover:border-emerald-400 rounded-lg transition-all duration-300 hover:shadow-[0_0_20px_rgba(52,211,153,0.15)] flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-emerald-400 font-mono text-xs font-semibold uppercase tracking-wider">FNN / MLP</span>
+                        <!-- Icon -->
+                        <div class="w-8 h-8 rounded border border-emerald-500/20 bg-emerald-500/5 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
+                            <span class="font-mono text-xs font-bold">FF</span>
+                        </div>
+                    </div>
+                    <h3 class="font-orbitron font-bold text-base text-white mb-2 uppercase">
+                        Feedforward Neural Networks
+                    </h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Arquitectura clásica unidireccional. La información se propaga exclusivamente hacia adelante, sin ciclos ni bucles de retroalimentación. Empleada para clasificación tabular elemental y regresión lineal compleja.
+                    </p>
+                </div>
+                <div class="mt-4 border-t border-slate-800/80 pt-3 text-[10px] font-mono text-slate-500 flex justify-between">
+                    <span>CAPAS: DENSAS (FC)</span>
+                    <span class="text-emerald-400">NOMINAL</span>
+                </div>
+            </div>
+
+            <!-- Card 2: CNN -->
+            <div class="p-6 bg-slate-900/20 backdrop-blur-sm border border-cyan-500/20 hover:border-cyan-400 rounded-lg transition-all duration-300 hover:shadow-[0_0_20px_rgba(34,211,238,0.15)] flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-cyan-400 font-mono text-xs font-semibold uppercase tracking-wider">CNN</span>
+                        <!-- Icon -->
+                        <div class="w-8 h-8 rounded border border-cyan-500/20 bg-cyan-500/5 flex items-center justify-center text-cyan-400 group-hover:scale-110 transition-transform">
+                            <span class="font-mono text-xs font-bold">CN</span>
+                        </div>
+                    </div>
+                    <h3 class="font-orbitron font-bold text-base text-white mb-2 uppercase">
+                        Convolucionales (CNN)
+                    </h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Estructuras optimizadas para procesar arreglos matriciales de datos de alta dimensión (como imágenes o audio). Utilizan operaciones matemáticas de convolución y agrupamiento (pooling) para extraer características jerárquicas espaciales.
+                    </p>
+                </div>
+                <div class="mt-4 border-t border-slate-800/80 pt-3 text-[10px] font-mono text-slate-500 flex justify-between">
+                    <span>CAPAS: CONV / POOL</span>
+                    <span class="text-cyan-400">MULTIDIM</span>
+                </div>
+            </div>
+
+            <!-- Card 3: RNN -->
+            <div class="p-6 bg-slate-900/20 backdrop-blur-sm border border-indigo-500/20 hover:border-indigo-400 rounded-lg transition-all duration-300 hover:shadow-[0_0_20px_rgba(99,102,241,0.15)] flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-indigo-400 font-mono text-xs font-semibold uppercase tracking-wider">RNN / LSTM</span>
+                        <!-- Icon -->
+                        <div class="w-8 h-8 rounded border border-indigo-500/20 bg-indigo-500/5 flex items-center justify-center text-indigo-400 group-hover:scale-110 transition-transform">
+                            <span class="font-mono text-xs font-bold">RN</span>
+                        </div>
+                    </div>
+                    <h3 class="font-orbitron font-bold text-base text-white mb-2 uppercase">
+                        Recurrentes (RNN)
+                    </h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Redes con bucles recurrentes internos que retienen estados intermedios. Diseñadas para series temporales e información secuencial continua (texto o voz), superando la limitación de la memoria a corto plazo mediante celdas LSTM o GRU.
+                    </p>
+                </div>
+                <div class="mt-4 border-t border-slate-800/80 pt-3 text-[10px] font-mono text-slate-500 flex justify-between">
+                    <span>ESTADO: RECURRENTE</span>
+                    <span class="text-indigo-400">MEMORIA</span>
+                </div>
+            </div>
+
+            <!-- Card 4: Transformers -->
+            <div class="p-6 bg-slate-900/20 backdrop-blur-sm border border-amber-500/20 hover:border-amber-400 rounded-lg transition-all duration-300 hover:shadow-[0_0_20px_rgba(245,158,11,0.15)] flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-amber-400 font-mono text-xs font-semibold uppercase tracking-wider">ATTENTION</span>
+                        <!-- Icon -->
+                        <div class="w-8 h-8 rounded border border-amber-500/20 bg-amber-500/5 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform">
+                            <span class="font-mono text-xs font-bold">TF</span>
+                        </div>
+                    </div>
+                    <h3 class="font-orbitron font-bold text-base text-white mb-2 uppercase">
+                        Transformers
+                    </h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Arquitectura basada en el mecanismo de auto-atención (self-attention) paralela. Eliminan la necesidad de procesamiento secuencial estricto, permitiendo el entrenamiento masivo de modelos lingüísticos avanzados (como LLMs y GPT).
+                    </p>
+                </div>
+                <div class="mt-4 border-t border-slate-800/80 pt-3 text-[10px] font-mono text-slate-500 flex justify-between">
+                    <span>MECANISMO: ATTENTION</span>
+                    <span class="text-amber-400">SOTA</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Live Clock JavaScript -->
+<script>
+    function updateClock() {
+        const now = new Date();
+        const hours = String(now.getHours()).padStart(2, '0');
+        const minutes = String(now.getMinutes()).padStart(2, '0');
+        const seconds = String(now.getSeconds()).padStart(2, '0');
+        document.getElementById('live-clock').textContent = `${hours}:${minutes}:${seconds}`;
+    }
+    setInterval(updateClock, 1000);
+    updateClock(); // Initialize immediately
+</script>
+{% endblock %}
